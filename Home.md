@@ -25,11 +25,9 @@ Lightweight and easy to use
 Ideal for learners and educators
 
 # 📁 Project Structure
- JavaBuddyCLI/
-- ├── JavaBuddyCLI.java
-- ├── manifest.txt
-- ├── resources/
--       └── icon_128x128.png
+JavaBuddyCLI/JavaBuddyCLI.java
+JavaBuddyCLI/manifest.txt
+JavaBuddyCLI/resources/icon_128x128.png
 
 # 🧑‍💻 Contributing
 Feel free to fork the repo, submit pull requests, or suggest features via issues. Contributions are welcome!
