@@ -3,9 +3,9 @@
 JavaBuddyCLI is a helpful Java Command Line application designed to assist students in learning Java by explaining terms, methods, and libraries in very simple terms easy enough for a child to understand. It features a friendly interface and a custom icon to enhance the user experience. With example explanation and code samples to show the user how the term, method, or library would in java itself I believe to program would be a most welcomed companion to anybody wanting to learn Java.
 
 # Features
-- [ ] Interactive Java learning assistant :smile:
+- [x] Interactive Java learning assistant :smile:
 - [x] Explains Java concepts with examples & sample code
-- [ ] Custom icon branding (JavaBuddy)
+- [x] Custom icon branding (JavaBuddy)
 
 # 📦 Installation
 ## Compile
@@ -25,9 +25,14 @@ Lightweight and easy to use
 Ideal for learners and educators
 
 # 📁 Project Structure
-JavaBuddyCLI/JavaBuddyCLI.java/n
-JavaBuddyCLI/manifest.txt
-JavaBuddyCLI/resources/icon_128x128.png
+```java
+/*
+JavaBuddyCLI/
+JavaBuddyCLI.java
+manifest.txt
+/resources/icon_128x128.png
+/*
+```
 
 # 🧑‍💻 Contributing
 Feel free to fork the repo, submit pull requests, or suggest features via issues. Contributions are welcome!
