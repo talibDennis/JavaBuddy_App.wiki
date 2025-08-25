@@ -9,7 +9,7 @@ JavaBuddyCLI is a helpful Java Command Line application designed to assist stude
 
 # 📦 Installation
 ## Compile
-```java
+```shell
 javac -cp gson-2.10.1.jar -d out src/main/java/JavaBuddyCLI.java
 ```
 
