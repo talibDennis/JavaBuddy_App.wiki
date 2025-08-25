@@ -14,7 +14,9 @@ javac -cp gson-2.10.1.jar -d out src/main/java/JavaBuddyCLI.java
 ```
 
 ## Run
+```shell
 java -cp gson-2.10.1.jar:out JavaBuddyCLI
+```
 
 # 🧰 Features
 Explains Java concepts with examples
