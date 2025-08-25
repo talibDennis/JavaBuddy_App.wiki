@@ -27,10 +27,14 @@ Ideal for learners and educators
 # 📁 Project Structure
 ```java
 /*
-JavaBuddyCLI/
-JavaBuddyCLI.java
-manifest.txt
-/resources/icon_128x128.png
+JavaBuddyCLI.app/
+├── Contents/
+│   ├── MacOS/
+│   │   └── JavaBuddyLauncher  ← Shell script to compile and run the app
+│   ├── Resources/
+│   │   ├── JavaBuddyCLI.java  ← Your Java source file
+│   │   └── glossary.json      ← Glossary data
+│   └── Info.plist             ← macOS app metadata
 /*
 ```
 
