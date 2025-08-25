@@ -25,7 +25,7 @@ Lightweight and easy to use
 Ideal for learners and educators
 
 # 📁 Project Structure
-JavaBuddyCLI/JavaBuddyCLI.java
+JavaBuddyCLI/JavaBuddyCLI.java/n
 JavaBuddyCLI/manifest.txt
 JavaBuddyCLI/resources/icon_128x128.png
 
